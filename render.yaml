@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: realistic-art-shorts-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: HF_TOKEN
+        sync: false
+      - key: FAL_KEY
+        sync: false
